@@ -2,9 +2,9 @@ Welcome to the Yevelp!
 This is the mock website of yelp except we only provide event search! Fun, right?
 SO let's take a tour about this website.
 
-#Users
+# Users
 Welcome! but first, please register so we can better help you.
-##Register
+## Register
 you are new here and we would love to hear more about you! choose your fav username and password, also, don't forget to choose you are a customer or seller. (For testing purpose, we provide registration for admin type, that could be removed for the public version.)
 
 ## Profile
