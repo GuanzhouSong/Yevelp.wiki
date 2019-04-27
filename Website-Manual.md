@@ -5,7 +5,7 @@ SO let's take a tour about this website.
 # Users
 Welcome! but first, please register so we can better help you.
 ## Register
-you are new here and we would love to hear more about you! choose your fav username and password, also, don't forget to choose you are a customer or seller. (For testing purpose, we provide registration for admin type, that could be removed for the public version.)
+You are new here and we would love to hear more about you! choose your fav username and password, also, don't forget to choose you are a customer or seller. (For testing purpose, we provide registration for admin type, that could be removed for the public version.)
 
 ## Profile
 ### Update your profile
@@ -27,13 +27,13 @@ Looks like you already enter the city you live in, and now just browse the list 
 ## Detail Page
 I can see you are interested in this event right? The detail says the descripsion about this event and at the bottom you can see it's review, maybe you can find a friend or two. 
 
-### join
+### Join
 Don't rush to hit the join button cause that requires to login, or seller may not know who you are and cannot prepare the right things for you!
 
-### save to Favorite
+### Save to Favorite
 Same here, please log in so next time you want to check, we will know who you are and show your fav.
 
 ### Write Comment
-looks like you have something to say? Is it good or bad? Anyway, you have to attend the event before you make any comment. Make sense?
+Looks like you have something to say? Is it good or bad? Anyway, you have to attend the event before you make any comment. Make sense?
 
 
